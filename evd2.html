@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <body>
+<button id="btn">Click Me</button>
+<script>
+const btn = document.getElementById("btn");
+
+// Listen for custom event
+btn.addEventListener("helloEvent", (e) => {
+  console.log("Custom Event Fired!", e.detail);
+});
+
+// Create and dispatch custom event
+const event = new CustomEvent("helloEvent", {
+  detail: { message: "Hi from custom event" }
+});
+
+btn.dispatchEvent(event);
+</script>
+
+
+
+    </body>
+
+</html>
